@@ -1,0 +1,18 @@
+:root { font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; line-height: 1.4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1220; color: #e8ecf1; }
+.container { max-width: 720px; margin: 40px auto; padding: 0 16px; }
+.card { background: #121a2b; border: 1px solid #1f2a44; border-radius: 14px; padding: 16px; }
+.row { display:flex; gap:10px; align-items:center; }
+.input { flex:1; padding: 12px 14px; border-radius: 12px; border: 1px solid #223152; background: #0f1729; color: #e8ecf1; }
+.btn { padding: 10px 14px; border-radius: 10px; border: 1px solid #223152; background:#0f1729; color:#e8ecf1; cursor:pointer; }
+.list { border:1px solid #223152; border-radius:12px; overflow:hidden; }
+.item { padding:10px 12px; background:#0f1729; border-bottom:1px solid #223152; cursor:pointer; }
+.item:hover { background:#111c33; }
+.item:last-child { border-bottom:none; }
+.badge { display:inline-block; padding:4px 8px; background:#18223a; border:1px solid #223152; border-radius:999px; font-size:12px; }
+.grid { display:grid; grid-template-columns: repeat(2,1fr); gap:12px; }
+.center { text-align:center; }
+.hint { font-size: 12px; opacity:.8 }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+

@@ -1,0 +1,21 @@
+# общие
+node_modules
+dist
+.vite
+.env
+.env.local
+.env.*.local
+
+# фронт
+weather-frontend/.env
+weather-frontend/dist
+
+# бэк
+weather-backend/.env
+node_modules
+dist
+.vite
+.env
+.env.local
+.env.*.local
+frontend/.env
